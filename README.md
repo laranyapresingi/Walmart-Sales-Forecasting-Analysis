@@ -25,7 +25,7 @@ The model prioritizes store-specific IDs and the specific week of the year over 
 
 
 ### **2. Actual vs. Predicted Performance**
-The model demonstrates high reliability ($R^2$ > 0.90) across most stores, though it tends to slightly under-predict extreme "Black Friday" outliers.
+The model demonstrates high reliability ($R^2$ > 0.90) across most stores.
 
 <img width="1059" height="684" alt="image" src="https://github.com/user-attachments/assets/7175ce5e-609b-4395-a251-26918d4dc4dd" />
 
@@ -54,5 +54,4 @@ The prediction errors follow a normal distribution centered at zero, proving tha
 
 ### **How to Use**
 1. Clone this repo.
-2. Install requirements: `pip install -r requirements.txt`.
-3. Run the Jupyter Notebook: `Walmart_Analysis.ipynb`.
+2. Run the Jupyter Notebook: `Walmart_Analysis.ipynb`.
